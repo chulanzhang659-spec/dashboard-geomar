@@ -1,0 +1,143 @@
+[
+  {
+    "capture_key": "anns-rosary",
+    "competitor_id": "anns-rosary",
+    "shop_name": "安的玫瑰庄园身体护理旗舰店",
+    "shop_links": [
+      "https://haohuo.jinritemai.com/views/shop/index?id=EkPxgIq"
+    ],
+    "captured_at": "2026-11-30T02:20:01.749Z",
+    "period": "近30天 (2026/10/31 ~ 2026/11/29)",
+    "metrics": {
+      "销售额": "50w-100w",
+      "销量": "2500-5000",
+      "销售均价": "200-300",
+      "带货商品": "51",
+      "带货视频": "145",
+      "带货直播": "139",
+      "带货达人": "17"
+    },
+    "daily_rows": [
+      {
+        "date": "2026/11/29",
+        "sales": "2500-5000",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "73",
+        "conversion": "0-5%",
+        "products": "19",
+        "active_products": "7",
+        "videos": "0",
+        "lives": "9",
+        "creators": "5"
+      },
+      {
+        "date": "2026/11/28",
+        "sales": "2500-5000",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "233",
+        "conversion": "5%-10%",
+        "products": "12",
+        "active_products": "8",
+        "videos": "2",
+        "lives": "2",
+        "creators": "2"
+      },
+      {
+        "date": "2026/11/27",
+        "sales": "5000-1w",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "644",
+        "conversion": "5%-10%",
+        "products": "19",
+        "active_products": "11",
+        "videos": "4",
+        "lives": "3",
+        "creators": "3"
+      },
+      {
+        "date": "2026/11/26",
+        "sales": "5000-1w",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "541",
+        "conversion": "0-5%",
+        "products": "15",
+        "active_products": "11",
+        "videos": "12",
+        "lives": "5",
+        "creators": "4"
+      },
+      {
+        "date": "2026/11/25",
+        "sales": "5000-1w",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "563",
+        "conversion": "0-5%",
+        "products": "14",
+        "active_products": "10",
+        "videos": "14",
+        "lives": "5",
+        "creators": "3"
+      },
+      {
+        "date": "2026/11/24",
+        "sales": "1w-2.5w",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "397",
+        "conversion": "5%-10%",
+        "products": "18",
+        "active_products": "9",
+        "videos": "14",
+        "lives": "7",
+        "creators": "5"
+      },
+      {
+        "date": "2026/11/23",
+        "sales": "5000-1w",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "494",
+        "conversion": "5%-10%",
+        "products": "13",
+        "active_products": "7",
+        "videos": "12",
+        "lives": "4",
+        "creators": "4"
+      },
+      {
+        "date": "2026/11/22",
+        "sales": "1w-2.5w",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "640",
+        "conversion": "5%-10%",
+        "products": "20",
+        "active_products": "14",
+        "videos": "5",
+        "lives": "4",
+        "creators": "3"
+      },
+      {
+        "date": "2026/11/21",
+        "sales": "2.5w-5w",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "988",
+        "conversion": "5%-10%",
+        "products": "20",
+        "active_products": "17",
+        "videos": "10",
+        "lives": "10",
+        "creators": "5"
+      }
+    ],
+    "identity_status": "verified_exact_profile",
+    "identity_basis": "与既有核验记录店铺ID一致；账号关联状态沿用原核验日期，不把同名当匹配",
+    "limitation": "近30天为滚动区间估计；逐日只包含当前已加载分页；旧月度历史保留其原采集日期"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "competitor_id": "sabon",
+  "platform": "天猫",
+  "shop_name": "Sabon海外旗舰店",
+  "shop_url": "https://sabon.tmall.hk",
+  "captured_at": "2026-10-21T01:42:06.545Z",
+  "capture_status": "partial_capture",
+  "scope": "10月21日逐店打开天猫首页；商品卡片可见，但价格只有¥符号、无数字；买家登录失效，商品详情未能复核",
+  "products": [],
+  "missing": [
+    "今日商品详情与选中SKU数字总价",
+    "优惠及赠品适用条件",
+    "当日销量TOP证据"
+  ],
+  "blocker": null,
+  "storefront_card_titles": [
+    "【双11抢购】SABON磨砂膏香氛身体精油去角质送礼明星同款",
+    "【双11抢购】SABON沐浴油沐浴露送礼新升级清透香氛清洁萨邦",
+    "【双11抢购】SABON萨邦身体润肤乳液身体乳秋冬护肤送礼",
+    "【淘宝秒杀】SABON身体精油磨砂膏60g尝鲜试用木瓜乐活白茶去角质",
+    "【双11抢购】SABON黄油护手霜植物菁萃呵护手部送礼明星同款",
+    "【淘宝秒杀】SABON香氛沐浴油100ml尝鲜试用白茶翠绿舒悦橄榄",
+    "【双11抢购】SABON沐浴油沐浴露秋冬送礼香氛清洁明星同款",
+    "【明星同款】SABON萨邦菁萃精华油100ml身体油木瓜乐活白茶翠绿",
+    "【云旗专属云间焕肤礼】SABON萨邦清透香氛沐浴油身体精油磨砂膏",
+    "【云旗专属云间润肤礼】SABON萨邦清透香氛沐浴油丝滑身体乳"
+  ],
+  "method": "Browser Act Chrome 买家前台正常网页；2026-10-21逐店尝试",
+  "raw_audit_files": [
+    "tmall-storefront-20261021-audit.json",
+    "tmall-known-skus-20261021-audit.json"
+  ]
+}

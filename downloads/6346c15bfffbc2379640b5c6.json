@@ -1,1 +1,47 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"E8lrRtd6gGnBSW3y9MjiVw==","iv":"5DPxdRK0BDHIrgRW","ciphertext":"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"}
+{
+  "competitor_id": "sabon",
+  "platform": "天猫",
+  "shop_name": "Sabon海外旗舰店",
+  "shop_url": "https://sabon.tmall.hk",
+  "shop_scope": "已核验商品页所示店铺",
+  "captured_at": "2026-12-05T09:36:54.201213+08:00",
+  "capture_status": "partial_capture",
+  "scope": "2026-12-05 登录淘宝买家网页逐店核验店铺，并进入首个可见商品详情；数字展示价、页面优惠提示和可见规格组合已留证。未选择SKU、未进入结算，不把页面起价当成交价。",
+  "products": [
+    {
+      "rank": "首个可见商品链接",
+      "rank_basis": "店铺页首个可进入商品，不代表销量排名",
+      "title": "【官方正品】SABON磨砂膏香氛身体精油去角质送礼明星同款",
+      "product_id": "629770253933",
+      "product_url": "https://detail.tmall.hk/hk/item.htm?id=629770253933",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 340.0,
+      "display_price_kind": "detail",
+      "price_label": "优惠前起价；规格未选中，非最终结算价",
+      "alternative_price": null,
+      "alternative_price_condition": null,
+      "bundle_contents_raw": "320g 600g 香味 切换大图模式 热销香型|白茶 冬日限定|金色柑橘 热销香型|翠绿玫瑰 热卖推荐|清漾茉莉 店长推荐|玫瑰花茶 热卖推荐|舒悦橄榄 死海之境 广藿香薰衣草 薰衣草苹果 明星推荐|橘林雪松(绅士) 广藿香薰衣草【效期至27年6月】",
+      "gift_copy": null,
+      "gift_reason": "页面未取得独立额外赠品条件；不表示无赠品",
+      "coupon_conditions": "优惠资格、叠加和结算页未核验",
+      "link_status": "商品详情页可打开；页面数字展示价可见；规格未选中",
+      "unavailable_reason": "规格未选中，最终到手价及赠品资格未知",
+      "visible_sku_options_excerpt": "320g 600g 香味 切换大图模式 热销香型|白茶 冬日限定|金色柑橘 热销香型|翠绿玫瑰 热卖推荐|清漾茉莉 店长推荐|玫瑰花茶 热卖推荐|舒悦橄榄 死海之境 广藿香薰衣草 薰衣草苹果 明星推荐|橘林雪松(绅士) 广藿香薰衣草【效期至27年6月】",
+      "evidence": [
+        "daily-refresh-20261205/tmall-frontend-audit.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品与当日销量TOP未核验",
+    "选中SKU价及结算价未核验",
+    "赠品内容与领取资格未完整核验"
+  ],
+  "blocker": null,
+  "method": "browser-act Chrome 淘宝买家网页；逐店打开商品详情",
+  "raw_audit_files": [
+    "daily-refresh-20261205/tmall-frontend-audit.json"
+  ],
+  "source_record_file": "sabon-tmall-20261205-observations.json"
+}

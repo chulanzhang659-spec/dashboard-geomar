@@ -1,1 +1,47 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"E8lrRtd6gGnBSW3y9MjiVw==","iv":"9i7j5YaCfMjnCVKL","ciphertext":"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"}
+{
+  "competitor_id": "weilan",
+  "platform": "天猫",
+  "shop_name": "未兰旗舰店",
+  "shop_url": "https://weilanhzp.tmall.com",
+  "shop_scope": "已核验商品页所示店铺",
+  "captured_at": "2026-12-04T10:23:49.018593+08:00",
+  "capture_status": "partial_capture",
+  "scope": "2026-12-04 登录淘宝买家网页逐店核验店铺，并进入首个可见商品详情；数字展示价、页面优惠提示和可见规格组合已留证。未选择SKU、未进入结算，不把页面起价当成交价。",
+  "products": [
+    {
+      "rank": "首个可见商品链接",
+      "rank_basis": "店铺页首个可进入商品，不代表销量排名",
+      "title": "未兰身体磨砂膏海盐去角质果酸祛痘浴盐清洁保湿嫩肤控油男女",
+      "product_id": "641892987370",
+      "product_url": "https://detail.tmall.com/item.htm?id=641892987370",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 59.0,
+      "display_price_kind": "detail",
+      "price_label": "店铺优惠后起价；规格未选中，非最终结算价",
+      "alternative_price": 69.5,
+      "alternative_price_condition": "页面显示优惠前起价或标价；规格未选中",
+      "bundle_contents_raw": "150g 香味 切换大图模式 【油痘肌爱买！】海盐款150g+果酸款150g 【粗糙肌爱买！】海盐款150g+粉盐款150g 【干性肌爱买！】海盐款150g+精油款150g 【2罐划算！】果酸款150g*2 【2罐划算！】海盐款150g*2 【省心组合装】果酸款150g+沐浴刷 【省心组合装】海盐款150g+沐浴刷 【省心组合装】粉盐款150g+沐浴刷 【省心组合装】精油款150g+沐浴刷 【祛痘焕亮】果酸款150g 【嫩肤焕亮】海盐款150g 【嫩肤焕亮】粉盐款150g 【嫩肤保湿】精油款150g 【清凉磨法】沁凉款150g 【旅行组合装】海盐款150g+海盐款30g*2 【旅行组合装】果酸款150g+果酸款30g*2 【大罐用一冬！】果酸款280g*1 【大罐用一冬！】果酸款280g*2 【大罐用一冬！】海盐款280g+果酸款280g",
+      "gift_copy": null,
+      "gift_reason": "页面有“送赠品”提示，但赠品内容与领取资格未显示",
+      "coupon_conditions": "页面已享受提示：超级立减15%省10.5元; 页面可再享提示：今晚8点满200减25 送赠品（资格未核验）",
+      "link_status": "商品详情页可打开；页面数字展示价可见；规格未选中",
+      "unavailable_reason": "规格未选中，最终到手价及赠品资格未知",
+      "visible_sku_options_excerpt": "150g 香味 切换大图模式 【油痘肌爱买！】海盐款150g+果酸款150g 【粗糙肌爱买！】海盐款150g+粉盐款150g 【干性肌爱买！】海盐款150g+精油款150g 【2罐划算！】果酸款150g*2 【2罐划算！】海盐款150g*2 【省心组合装】果酸款150g+沐浴刷 【省心组合装】海盐款150g+沐浴刷 【省心组合装】粉盐款150g+沐浴刷 【省心组合装】精油款150g+沐浴刷 【祛痘焕亮】果酸款150g 【嫩肤焕亮】海盐款150g 【嫩肤焕亮】粉盐款150g 【嫩肤保湿】精油款150g 【清凉磨法】沁凉款150g 【旅行组合装】海盐款150g+海盐款30g*2 【旅行组合装】果酸款150g+果酸款30g*2 【大罐用一冬！】果酸款280g*1 【大罐用一冬！】果酸款280g*2 【大罐用一冬！】海盐款280g+果酸款280g",
+      "evidence": [
+        "daily-refresh-20261204/tmall-frontend-audit.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品与当日销量TOP未核验",
+    "选中SKU价及结算价未核验",
+    "赠品内容与领取资格未完整核验"
+  ],
+  "blocker": null,
+  "method": "browser-act Chrome 淘宝买家网页；逐店打开商品详情",
+  "raw_audit_files": [
+    "daily-refresh-20261204/tmall-frontend-audit.json"
+  ],
+  "source_record_file": "weilan-tmall-20261204-observations.json"
+}

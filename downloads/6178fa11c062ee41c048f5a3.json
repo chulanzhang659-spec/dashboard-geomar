@@ -1,1 +1,16 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"E8lrRtd6gGnBSW3y9MjiVw==","iv":"eHDSiwL+db6F8sEp","ciphertext":"Ek10e1J3ZIOxar+y9kXSkcoNN6BBjsPwECHYAU4i7AC1eEyBgaxsU9kBygU3dw5/UsVvpijkCYOJBAfvRJzOxTfENcdbn48syLLTjWrPClYLugQwyR/N+U6NMAVsKqbjaPlTzb4nSTZDLyXDS2SEYwOLRXzDQjFZyMjgmUWf217ejdWGs5LZL4JZ8i1iHry2D7E9XyLkbml/Hmpkxhl5wFW8qQNKB3kX7SGJCq1c5YgnHCk3kPCAMtqQtpbm1Q8sYqwrh/49No7vTcfDqmK+HqXWZ4Mod287uMrhv0OcVHdQtkEG73kn7mEbEJwPIJVtiZcs8mKNomlu1rz0fd/JkjtKYjBCIKoyTOyroZ1lkYUBNNIrARqztZ40qE3YQZjy3+FbwHtujb78snEVaJ+xOlJSaujcW6HUu2pllv2kDTeBcMUSvjLFfqKuA++4QhsMQNyKhOUb1w5iX6Z+gJRUfoVMf0YTem9DyaULZsq5iIRqQ4ULbnxxr17m+qiKCZEDjagnklWWweWNteFqbl+VgRWt3iUKu01Fqv51Ivxk8lCoI1IyEFNJbOXmiU+HB5whf3/oYEqeIerk/Rm5Vp64VcUz8IA6mPCKn93WKOqwSD2FAPk2RKm8t0RuKwkf4WiV7Ky4hsZQNAwKbsaPheREN+fWerLUIgmfiCCIrouFU8boIDPCADFd0G4u2ffwN5tdgW3SGldOovoG3Xi5Sr0mk7mjWjgLpjqXfynayGSWXRWWw4kMXlRNPhByLWQoG4vMYk6aoChomNCTHQJU8f25kWFwHm8XBluYWjRW7kPA7hYT5CY/sBPecIceKztul7WE14LaN7GihHtWj47hkMFBCho="}
+{
+  "competitor_id": "anns-rosary",
+  "platform": "天猫",
+  "shop_name": "ANNS ROSARY旗舰店",
+  "shop_url": "https://annsrosary.tmall.com",
+  "captured_at": "2026-12-17T09:49:48.114337+08:00",
+  "capture_status": "blocked_login_required",
+  "scope": "2026-12-17 已逐店打开旗舰店并尝试商品详情；详情页跳转买家登录，未取得商品规格或价格。",
+  "extraction_method": "Browser Act 当前Chrome已登录网页入口检查",
+  "products": [],
+  "missing": [
+    "淘宝个人买家登录后重开商品详情",
+    "选中SKU与数字价格",
+    "优惠及赠品条件"
+  ]
+}

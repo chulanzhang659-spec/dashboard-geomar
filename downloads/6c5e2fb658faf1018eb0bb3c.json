@@ -1,0 +1,43 @@
+{
+  "competitor_id": "anns-rosary",
+  "platform": "天猫",
+  "shop_name": "ANNS ROSARY旗舰店",
+  "shop_url": "https://annsrosary.tmall.com",
+  "captured_at": "2026-10-20T04:07:33.573Z",
+  "capture_status": "partial_capture",
+  "scope": "10月20日正常打开天猫商品详情并复查历史样本首款；选中规格已核验；当日总价只记录完整显示的数值",
+  "products": [
+    {
+      "rank": "旧样本1",
+      "rank_basis": "复查历史已核验商品，不代表今日销量排名",
+      "title": "【回购券双11可用】安的玫瑰庄园磨砂膏身体乳旅行装套组清洁保湿",
+      "product_id": "975186358712",
+      "product_url": "https://detail.tmall.com/item.htm?abbucket=0&id=975186358712&mi_id=0000wCd-8JXspP3I4_iRYVzVpgDLRUMTZda7zprGoE6BGFA&ns=1&skuId=6118158869912&xxc=taobaoSearch",
+      "sku": "乌木磨砂膏100g+乌木身体霜50g 推荐",
+      "selected_sku_display_price": 39.9,
+      "price_label": "2026-10-20 选中旅行套组规格，页面显示店铺优惠后价；优惠前￥49.9",
+      "alternative_price": null,
+      "alternative_price_condition": null,
+      "bundle_contents_raw": null,
+      "gift_copy": null,
+      "gift_reason": "今日商品页未取得可确认的独立赠品条件",
+      "coupon_conditions": "具体领券、会员资格、叠加及结算未操作核实",
+      "link_status": "页面可打开；规格已选中",
+      "unavailable_reason": null,
+      "evidence": [
+        "tmall-known-skus-20261020-audit.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余历史样本商品及当日销量TOP未核验",
+    "当前赠品、会员及优惠适用条件未完整核验"
+  ],
+  "blocker": null,
+  "method": "browser-act Chrome 买家前台正常网页；10月20日逐店打开",
+  "raw_audit_files": [
+    "tmall-storefront-20261020-audit.json",
+    "tmall-known-skus-20261020-audit.json"
+  ],
+  "source_record_file": "anns-rosary-tmall-20261020-observations.json"
+}

@@ -1,0 +1,40 @@
+{
+  "competitor_id": "weilan",
+  "platform": "天猫",
+  "shop_name": "未兰旗舰店",
+  "shop_url": "https://weilanhzp.tmall.com",
+  "captured_at": "2026-10-23T02:39:24.770Z",
+  "capture_status": "partial_capture",
+  "scope": "10月23日打开已保存商品链接并核对页面当前数字展示价；每店1款样本。未验证选中规格、优惠叠加或赠品资格。",
+  "extraction_method": "Browser Act当前登录Chrome渲染详情页；未下单、未领券、未入会",
+  "products": [
+    {
+      "rank": "样本",
+      "rank_basis": "按已保存的商品链接复访，不代表销量排序",
+      "title": "未兰身体磨砂膏海盐去角质果酸祛痘浴盐清洁保湿嫩肤控油男女",
+      "product_id": "641892987370",
+      "product_url": "https://detail.tmall.com/item.htm?id=641892987370",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 59.0,
+      "display_price_kind": "detail",
+      "price_label": "店铺优惠后展示价；未点选规格、未结算，不能充当SKU价",
+      "coupon_conditions": "官方立减15%省10.5元；满480减60；送赠品",
+      "promotion_copy": "官方立减15%省10.5元；满480减60；送赠品",
+      "gift_copy": "送赠品",
+      "gift_status": "仅页面宣传；适用规格、数量及资格未核验",
+      "raw_product_card": "已售 5万+\n可开发票\n1812人评价\"使用体验很好\"\n超3千回头客\n超4万人加购\n店铺优惠后\n￥\n59\n优惠前￥69.5\n10月29日 24点\n结束\n已享受:\n官方立减15%省10.5元\n新增商品价格解释功能\n知道了\n可再享:\n满480减60\n送赠品\n磨砂膏\n回购榜·第3名\n预计明天18点前送达\n快递: 免运费\n多仓发货 至 上海市 宝山区 \n退货宝大促价保88VIP退货包运费假一赔四极速退款7天无理由退换\n信用卡支付\n净含量\n150g\n香味\n切换大图模式\n【油痘肌爱买！】海盐款150g+果酸款150g\n【粗糙肌爱买！】海盐款150g+粉盐款150g\n【干性肌爱买！】海盐款150g+精油款150g\n【2罐划算！】果酸款150g*2\n【2罐划算！】海盐款150g*2\n【祛痘焕亮】果酸款150g\n【嫩肤焕亮】海盐款150g\n【嫩肤焕亮】粉盐款150g\n【嫩肤保湿】精油款150g\n【清凉磨法】沁凉款150g\n果酸款150g+沐浴刷\n海盐款150g+沐浴刷\n数量\n有货\n领券购买\n收藏\n\n规则协",
+      "link_status": "商品详情页已打开；规格及最终到手价未核验",
+      "captured_at": "2026-10-23T02:39:24.770Z",
+      "evidence": [
+        "本机原始快照: work/daily-refresh-20261023/tmall-products/weilan.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品当日详情",
+    "本商品选中SKU价",
+    "赠品适用规格及完整资格",
+    "同规格同条件第二时点比较"
+  ]
+}

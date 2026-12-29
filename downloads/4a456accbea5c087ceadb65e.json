@@ -1,0 +1,40 @@
+{
+  "competitor_id": "sabon",
+  "platform": "天猫",
+  "shop_name": "Sabon海外旗舰店",
+  "shop_url": "https://sabon.tmall.hk",
+  "captured_at": "2026-10-23T02:39:07.224Z",
+  "capture_status": "partial_capture",
+  "scope": "10月23日打开已保存商品链接并核对页面当前数字展示价；每店1款样本。未验证选中规格、优惠叠加或赠品资格。",
+  "extraction_method": "Browser Act当前登录Chrome渲染详情页；未下单、未领券、未入会",
+  "products": [
+    {
+      "rank": "样本",
+      "rank_basis": "按已保存的商品链接复访，不代表销量排序",
+      "title": "【双11抢购】SABON磨砂膏香氛身体精油去角质送礼明星同款",
+      "product_id": "629770253933",
+      "product_url": "https://detail.tmall.hk/hk/item.htm?id=629770253933",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 285.75,
+      "display_price_kind": "detail",
+      "price_label": "平台加补后展示价；未点选规格、未结算，不能充当SKU价",
+      "coupon_conditions": "官方立减15%省51元；满480减60；送赠品；领券购买",
+      "promotion_copy": "官方立减15%省51元；满480减60；送赠品；领券购买",
+      "gift_copy": "送赠品",
+      "gift_status": "仅页面宣传；适用规格、数量及资格未核验",
+      "raw_product_card": "已售 2万+\n128人评价\"气味好闻\"\n超1千回头客\n超3万人加购\n平台加补后\n￥\n285.75\n优惠前￥340\n10月29日 24点\n结束\n进口税 价格已含税\n已享受:\n官方立减15%省51元\n淘金币已抵3.25元\n新增商品价格解释功能\n知道了\n可再享:\n满480减60\n送赠品\n轻松领红包，惊喜周边免费拿！\n18:30前付款，10月24日送货上门，晚到必赔\n运费: 免运费\n杭州下沙保税区 至 上海市 宝山区 \n退货宝大促价保不支持7天无理由退货正品保障品质严保证照公示\n信用卡支付\nAI智能筛选\n快速找到你要的款式\n生成筛选项\n新增AI筛选功能\n可通过筛选项快速找到款式\n知道了\n净含量\n320g\n600g\n香味\n切换大图模式\n热销香型|白茶\n热销香型|翠绿玫瑰\n26年新品|木瓜乐活\n热卖推荐|清漾茉莉\n店长推荐|玫瑰花茶\n热卖推荐|舒悦橄榄\n琉光夜宴限定\n广藿香薰衣草【效期至27年6月】\n薰衣草苹果\n白茶礼颂限定\n明星推荐|橘林雪松(绅士)\n数量\n有货\n加入购物车\n领券购买\n收藏\n\n规则",
+      "link_status": "商品详情页已打开；规格及最终到手价未核验",
+      "captured_at": "2026-10-23T02:39:07.224Z",
+      "evidence": [
+        "本机原始快照: work/daily-refresh-20261023/tmall-products/sabon.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品当日详情",
+    "本商品选中SKU价",
+    "赠品适用规格及完整资格",
+    "同规格同条件第二时点比较"
+  ]
+}

@@ -1,0 +1,143 @@
+[
+  {
+    "capture_key": "weilan",
+    "competitor_id": "weilan",
+    "shop_name": "未兰官方旗舰店",
+    "shop_links": [
+      "https://haohuo.jinritemai.com/views/shop/index?id=kaoCLqu"
+    ],
+    "captured_at": "2026-11-20T02:03:48.527Z",
+    "period": "近30天 (2026/10/21 ~ 2026/11/19)",
+    "metrics": {
+      "销售额": "100w-250w",
+      "销量": "2.5w-5w",
+      "销售均价": "50-100",
+      "带货商品": "29",
+      "带货视频": "496",
+      "带货直播": "1550",
+      "带货达人": "382"
+    },
+    "daily_rows": [
+      {
+        "date": "2026/11/19",
+        "sales": "2.5w-5w",
+        "volume": "500-1000",
+        "orders": "0",
+        "views": "0",
+        "conversion": "--",
+        "products": "21",
+        "active_products": "13",
+        "videos": "10",
+        "lives": "121",
+        "creators": "95"
+      },
+      {
+        "date": "2026/11/18",
+        "sales": "2.5w-5w",
+        "volume": "500-1000",
+        "orders": "250-500",
+        "views": "6726",
+        "conversion": "5%-10%",
+        "products": "22",
+        "active_products": "13",
+        "videos": "49",
+        "lives": "114",
+        "creators": "99"
+      },
+      {
+        "date": "2026/11/17",
+        "sales": "2.5w-5w",
+        "volume": "500-1000",
+        "orders": "500-1000",
+        "views": "7307",
+        "conversion": "5%-10%",
+        "products": "22",
+        "active_products": "14",
+        "videos": "4",
+        "lives": "118",
+        "creators": "94"
+      },
+      {
+        "date": "2026/11/16",
+        "sales": "2.5w-5w",
+        "volume": "500-1000",
+        "orders": "500-1000",
+        "views": "8158",
+        "conversion": "5%-10%",
+        "products": "25",
+        "active_products": "17",
+        "videos": "36",
+        "lives": "106",
+        "creators": "99"
+      },
+      {
+        "date": "2026/11/15",
+        "sales": "2.5w-5w",
+        "volume": "500-1000",
+        "orders": "500-1000",
+        "views": "1.0w",
+        "conversion": "5%-10%",
+        "products": "25",
+        "active_products": "16",
+        "videos": "42",
+        "lives": "105",
+        "creators": "97"
+      },
+      {
+        "date": "2026/11/14",
+        "sales": "2.5w-5w",
+        "volume": "500-1000",
+        "orders": "500-1000",
+        "views": "1.1w",
+        "conversion": "5%-10%",
+        "products": "23",
+        "active_products": "15",
+        "videos": "43",
+        "lives": "105",
+        "creators": "98"
+      },
+      {
+        "date": "2026/11/13",
+        "sales": "2.5w-5w",
+        "volume": "500-1000",
+        "orders": "500-1000",
+        "views": "1.1w",
+        "conversion": "5%-10%",
+        "products": "23",
+        "active_products": "15",
+        "videos": "13",
+        "lives": "105",
+        "creators": "90"
+      },
+      {
+        "date": "2026/11/12",
+        "sales": "2.5w-5w",
+        "volume": "500-1000",
+        "orders": "250-500",
+        "views": "9321",
+        "conversion": "0-5%",
+        "products": "22",
+        "active_products": "17",
+        "videos": "59",
+        "lives": "108",
+        "creators": "98"
+      },
+      {
+        "date": "2026/11/11",
+        "sales": "5w-10w",
+        "volume": "1000-2500",
+        "orders": "1000-2500",
+        "views": "1.5w",
+        "conversion": "5%-10%",
+        "products": "22",
+        "active_products": "18",
+        "videos": "10",
+        "lives": "109",
+        "creators": "93"
+      }
+    ],
+    "identity_status": "verified_exact_profile",
+    "identity_basis": "与既有核验记录店铺ID一致；账号关联状态沿用原核验日期，不把同名当匹配",
+    "limitation": "近30天为滚动区间估计；逐日只包含当前已加载分页；旧月度历史保留其原采集日期"
+  }
+]

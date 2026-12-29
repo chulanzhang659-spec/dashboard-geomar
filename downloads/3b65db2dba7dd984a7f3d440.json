@@ -1,0 +1,46 @@
+{
+  "competitor_id": "weilan",
+  "platform": "天猫",
+  "shop_name": "未兰旗舰店",
+  "shop_url": "https://weilanhzp.tmall.com",
+  "shop_scope": "已核验商品页所示店铺",
+  "captured_at": "2026-11-17T09:39:59.295004+08:00",
+  "capture_status": "partial_capture",
+  "scope": "2026-11-17 登录淘宝买家网页逐店核验店铺，并进入首个可见商品详情；数字展示价、页面优惠提示和可见规格组合已留证。未选择SKU、未进入结算，不把页面起价当成交价。",
+  "products": [
+    {
+      "rank": "首个可见商品链接",
+      "rank_basis": "店铺页首个可进入商品，不代表销量排名",
+      "title": "未兰身体磨砂膏海盐去角质果酸祛痘浴盐清洁保湿嫩肤控油男女",
+      "product_id": "641892987370",
+      "product_url": "https://detail.tmall.com/item.htm?id=641892987370&sku_properties=147956252%3A75367458",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 59.0,
+      "display_price_kind": "detail",
+      "price_label": "店铺优惠后起价；规格未选中，非最终结算价",
+      "alternative_price": 69.5,
+      "alternative_price_condition": "页面显示优惠前起价或标价；规格未选中",
+      "bundle_contents_raw": "150g 香味 切换大图模式 【油痘肌爱买！】海盐款150g+果酸款150g 【粗糙肌爱买！】海盐款150g+粉盐款150g 【干性肌爱买！】海盐款150g+精油款150g 【2罐划算！】果酸款150g*2 【2罐划算！】海盐款150g*2 【祛痘焕亮】果酸款150g 【嫩肤焕亮】海盐款150g 【嫩肤焕亮】粉盐款150g 【嫩肤保湿】精油款150g 【清凉磨法】沁凉款150g 果酸款150g+沐浴刷 海盐款150g+沐浴刷",
+      "gift_copy": null,
+      "gift_reason": "页面有“送赠品”提示，但赠品内容与领取资格未显示",
+      "coupon_conditions": "页面已享受提示：官方立减15%省10.5元; 页面可再享提示：满200减25 送赠品 海盐身体磨砂膏 热销榜·第1名（资格未核验）",
+      "link_status": "商品详情页可打开；页面数字展示价可见；规格未选中",
+      "unavailable_reason": "规格未选中，最终到手价及赠品资格未知",
+      "visible_sku_options_excerpt": "150g 香味 切换大图模式 【油痘肌爱买！】海盐款150g+果酸款150g 【粗糙肌爱买！】海盐款150g+粉盐款150g 【干性肌爱买！】海盐款150g+精油款150g 【2罐划算！】果酸款150g*2 【2罐划算！】海盐款150g*2 【祛痘焕亮】果酸款150g 【嫩肤焕亮】海盐款150g 【嫩肤焕亮】粉盐款150g 【嫩肤保湿】精油款150g 【清凉磨法】沁凉款150g 果酸款150g+沐浴刷 海盐款150g+沐浴刷",
+      "evidence": [
+        "daily-refresh-20261117/tmall-frontend-audit.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品与当日销量TOP未核验",
+    "选中SKU价及结算价未核验",
+    "赠品内容与领取资格未完整核验"
+  ],
+  "blocker": null,
+  "method": "browser-act Chrome 淘宝买家网页；逐店打开商品详情",
+  "raw_audit_files": [
+    "daily-refresh-20261117/tmall-frontend-audit.json"
+  ]
+}
