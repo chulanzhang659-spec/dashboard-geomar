@@ -1,7 +1,3 @@
-# GEOMAR 吉儿玛
+# Operations dashboard
 
-Independent encrypted three-brand business dashboard.
-
-https://chulanzhang659-spec.github.io/dashboard-geomar/
-
-New data and gaps are marked inside the dashboard.
+Password-protected encrypted site.
